@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: notes-test-task
+
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/NotesTestTask}
